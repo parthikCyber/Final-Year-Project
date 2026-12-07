@@ -1,3 +1,11 @@
+![Python](https://img.shields.io/badge/Python-3.10-3776AB?logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-Web_App-000000?logo=flask&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-F7931E?logo=scikitlearn&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-Data-150458?logo=pandas&logoColor=white)
+![Accuracy](https://img.shields.io/badge/Accuracy-94.02%25-brightgreen)
+![Dataset](https://img.shields.io/badge/Dataset-CSE--CIC--IDS2018-blue)
+![Status](https://img.shields.io/badge/Status-Completed-success)
+
 # ML-Based Intrusion Detection System for Network Traffic Classification
 
 A Flask web application that uses supervised machine learning to classify network traffic as **Benign** or one of **13 attack classes**, trained on the CSE-CIC-IDS2018 dataset. Built as my Final Year Project for the Bachelor of Computer Science (Network Security) at INTI International University.
