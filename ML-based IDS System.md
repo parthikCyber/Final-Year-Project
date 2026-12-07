@@ -102,13 +102,8 @@ Create your own accounts in `users.json` (passwords should be hashed). No defaul
 
 ## Screenshots
 
-Add images to `screenshots/` and link them here:
+<img width="846" height="665" alt="image" src="https://github.com/user-attachments/assets/e34f4c39-3857-4a0a-afa0-335e28bf6b39" />
 
-```
-![Dashboard](screenshots/dashboard.png)
-![Detection Results](screenshots/results.png)
-![Model Comparison](screenshots/comparison.png)
-```
 
 ## Future Improvements
 
